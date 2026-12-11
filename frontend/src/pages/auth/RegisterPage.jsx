@@ -55,7 +55,12 @@ export function RegisterPage() {
       toast.success('Registration successful! Please setup your student profile.');
       navigate('/profile-setup');
     } catch (err) {
-      const msg = err.response?.data?.message || err.response?.data?.errors?.[0]?.msg || 'Registration failed';
+      const firstErr = err.response?.data?.errors?.[0];
+      const msg =
+        firstErr?.message ||
+        firstErr?.msg ||
+        err.response?.data?.message ||
+        'Registration failed — check that the backend server is reachable';
       toast.error(msg);
     } finally {
       setLoading(false);

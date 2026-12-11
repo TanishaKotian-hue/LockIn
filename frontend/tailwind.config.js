@@ -1,0 +1,42 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  darkMode: 'class',
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        bg: 'var(--bg)',
+        sidebar: 'var(--sidebar)',
+        surface: 'var(--surface)',
+        'surface-2': 'var(--surface-2)',
+        input: 'var(--input)',
+        border: 'var(--border)',
+        primary: 'var(--primary)',
+        'primary-hover': 'var(--primary-hover)',
+        'primary-pressed': 'var(--primary-pressed)',
+        'primary-soft': 'var(--primary-soft)',
+        'on-primary': 'var(--on-primary)',
+        accent: 'var(--accent)',
+        'accent-soft': 'var(--accent-soft)',
+        'on-accent': 'var(--on-accent)',
+        text: 'var(--text)',
+        'text-secondary': 'var(--text-secondary)',
+        'text-muted': 'var(--text-muted)',
+        'text-disabled': 'var(--text-disabled)',
+        pink: 'var(--pink)',
+        peach: 'var(--peach)',
+        sky: 'var(--sky)',
+        butter: 'var(--butter)',
+        success: 'var(--success)',
+        warning: 'var(--warning)',
+        danger: 'var(--danger)',
+        info: 'var(--info)',
+      },
+      fontFamily: {
+        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+        display: ['"Space Grotesk"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+      },
+    },
+  },
+  plugins: [],
+};
